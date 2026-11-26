@@ -4,7 +4,7 @@ Two ASCII knights walk in, ignite their laser swords and fight it out over twelv
 
 ![duel](preview.gif)
 
-<!-- With sound: drag an .mp4 into the GitHub editor to embed it here. -->
+🔊 The music is half the fun: **[watch the full fight with sound](duel.mp4)**.
 
 ## Run
 

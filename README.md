@@ -9,7 +9,7 @@ Copy it, run it, enjoy it. No `pip install`, no assets, no build step — even t
 
 | | Piece | Run it |
 |---|---|---|
-| <img src="duel/preview.gif" width="320" alt="duel"> | **[duel](duel/)** — two knights, two laser swords, a chiptune soundtrack, one winner (picked at random). | `python duel/duel.py` |
+| <img src="duel/preview.gif" width="320" alt="duel"> | **[duel](duel/)** — two knights, two laser swords, a chiptune soundtrack, one winner (picked at random). [🔊 with sound](duel/duel.mp4) | `python duel/duel.py` |
 
 <!-- Add new pieces here: preview GIF · name + one line · command -->
 
