@@ -26,19 +26,6 @@ Copy it, run it, enjoy it. No `pip install`, no assets, no build step — even t
 3. **Same piece, other languages** go in a subfolder of the piece (e.g. `duel/c/`), never in a separate tree.
 4. **Every piece ships a preview** (`preview.gif`) so it can be seen without running it.
 
-## Layout
-
-```
-champagne-problems/
-├── README.md        ← this gallery
-├── LICENSE
-└── <piece>/
-    ├── README.md    ← what it is, how to run it, flags, requirements
-    ├── <piece>.py
-    ├── preview.gif
-    └── c/           ← optional port
-```
-
 ## License
 
 [MIT](LICENSE)
